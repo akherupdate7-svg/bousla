@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="سهيل، كوتش بالذكاء الاصطناعي لموظفي مصر والخليج. يتحدث المصرية والخليجية والإنجليزية، على منهج الاتحاد الدولي للكوتشينج (ICF).">
+<meta property="og:title" content="سهيل من بصيرة">
+<meta property="og:description" content="سهيل، كوتش بالذكاء الاصطناعي لموظفي مصر والخليج. يتحدث المصرية والخليجية والإنجليزية، على منهج الاتحاد الدولي للكوتشينج (ICF).">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 L18.6 13.4 L30 16 L18.6 18.6 L16 30 L13.4 18.6 L2 16 L13.4 13.4 Z' fill='%23E5B04F'/%3E%3C/svg%3E">
+<style>
+:root { color-scheme: light; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+body { margin: 0; -webkit-text-size-adjust: 100%; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+</style>
+<title>سهيل من بصيرة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Reem+Kufi:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a night-sky hero with Suhail low on the horizon, then a dawn-lit page that reads in one column with a few full-width bands. */
+:root {
+  --bg: #F3F5FA;
+  --surface: #FFFFFF;
+  --ink: #131936;
+  --muted: #586080;
+  --line: #DCE1EE;
+  --accent: #B8781A;
+  --accent-ink: #8A570C;
+  --accent-soft: #F7EBD3;
+  --on-accent: #1B1406;
+  --good: #2E7A60;
+  --good-soft: #DDF0E8;
+  --bad: #A8452F;
+  --bad-soft: #F7E3DD;
+  --night-1: #070C24;
+  --night-2: #142056;
+  --night-3: #2C3170;
+  --dune: #050918;
+  --star: #FFD38A;
+  --night-ink: #EEF0FA;
+  --night-muted: #A9B0D6;
+  --bubble-client: rgba(238, 240, 250, 0.09);
+  --bubble-coach: rgba(255, 211, 138, 0.14);
+  --font-display: "Reem Kufi", "IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", sans-serif;
+  --font-body: "IBM Plex Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, sans-serif;
+  --font-mono: "IBM Plex Mono", "IBM Plex Sans Arabic", ui-monospace, "SF Mono", Menlo, monospace;
+  --step--1: 0.84rem;
+  --step-0: 1rem;
+  --step-1: 1.2rem;
+  --step-2: 1.55rem;
+  --step-3: 2.1rem;
+  --step-4: clamp(2.2rem, 4.6vw, 3.4rem);
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0B0F22; --surface: #131A35; --ink: #E9ECF7; --muted: #9CA4C6; --line: #263157;
+    --accent: #E5B04F; --accent-ink: #F2C774; --accent-soft: #2B2412; --on-accent: #1B1406;
+    --good: #6CCBA6; --good-soft: #13302A; --bad: #EE9A84; --bad-soft: #35191A;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0B0F22; --surface: #131A35; --ink: #E9ECF7; --muted: #9CA4C6; --line: #263157;
+  --accent: #E5B04F; --accent-ink: #F2C774; --accent-soft: #2B2412; --on-accent: #1B1406;
+  --good: #6CCBA6; --good-soft: #13302A; --bad: #EE9A84; --bad-soft: #35191A;
+  color-scheme: dark;
+}
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--step-0);
+  line-height: 1.75;
+}
+html[lang="en"] body { line-height: 1.6; }
+html:not([lang="en"]) .en, html[lang="en"] .ar { display: none !important; }
+html:not([lang="en"]) body { direction: rtl; }
+/* Arabic letters must stay joined: no tracking or uppercase on Arabic labels. */
+html:not([lang="en"]) :is(.eyebrow, .tag, .who, .chat-top span) { letter-spacing: 0; text-transform: none; }
+
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.25; margin: 0; text-wrap: balance; }
+h2 { font-size: var(--step-3); }
+h3 { font-size: var(--step-1); }
+p { margin: 0; }
+a { color: var(--accent-ink); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+.wrap {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1160px;
+  margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+section { padding-block: clamp(3.5rem, 8vw, 6rem); }
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.06em;
+  color: var(--accent-ink);
+  text-transform: uppercase;
+}
+.lede { color: var(--muted); max-width: 62ch; font-size: var(--step-1); }
+.section-head { display: grid; gap: 0.75rem; margin-bottom: 2.5rem; max-width: 760px; }
+.tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  white-space: nowrap;
+}
+
+/* ---------- draft notice + header ---------- */
+.draft {
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  font-size: var(--step--1);
+  text-align: center;
+}
+.draft .wrap { padding-block: 0.4rem; }
+body::before {
+  content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10;
+  background: var(--bg);
+}
+header.site {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 9;
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+header.site .wrap { display: flex; align-items: center; gap: 1.25rem; padding-block: 0.7rem; }
+.brand { display: flex; align-items: center; gap: 0.55rem; text-decoration: none; color: var(--ink); }
+.brand svg { width: 26px; height: 26px; flex: none; }
+.brand b { font-family: var(--font-display); font-size: 1.35rem; font-weight: 600; }
+.brand small { color: var(--muted); font-size: var(--step--1); }
+nav.links { display: flex; gap: 1.25rem; margin-inline-start: auto; }
+nav.links a { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+nav.links a:hover { color: var(--ink); }
+.header-actions { display: flex; gap: 0.6rem; align-items: center; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.4rem;
+  font: 500 0.95rem/1 var(--font-body);
+  padding: 0.75rem 1.15rem; border-radius: 999px; border: 1px solid transparent;
+  text-decoration: none; cursor: pointer; white-space: nowrap;
+}
+.btn-primary { background: var(--accent); color: var(--on-accent); }
+.btn-primary:hover { filter: brightness(1.06); }
+.btn-ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+.btn-ghost:hover { border-color: var(--muted); }
+.lang-btn { padding: 0.5rem 0.85rem; font-size: 0.85rem; }
+@media (max-width: 860px) {
+  nav.links { display: none; }
+  .header-actions { margin-inline-start: auto; }
+  .header-actions .btn-primary { display: none; }
+}
+
+/* ---------- hero: the night sky ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(120% 90% at 50% 120%, var(--night-3) 0%, var(--night-2) 38%, var(--night-1) 78%);
+  color: var(--night-ink);
+  padding-block: 0;
+}
+#sky { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.hero-inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+  padding-block: clamp(3rem, 7vw, 5.5rem) 0;
+}
+.hero-copy { display: grid; gap: 1.3rem; min-width: 0; }
+.hero .eyebrow { color: var(--star); }
+.hero h1 { font-size: var(--step-4); font-weight: 700; }
+.hero h1 .gold { color: var(--star); }
+.hero-sub { color: var(--night-muted); font-size: var(--step-1); max-width: 54ch; }
+.hero-ctas { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.hero .btn-ghost { color: var(--night-ink); border-color: rgba(238, 240, 250, 0.28); }
+.hero .btn-ghost:hover { border-color: var(--night-ink); }
+
+.chat-card {
+  min-width: 0;
+  background: rgba(7, 12, 36, 0.62);
+  border: 1px solid rgba(238, 240, 250, 0.14);
+  border-radius: 20px;
+  padding: 1.1rem;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  box-shadow: 0 30px 80px rgba(2, 4, 16, 0.55);
+}
+.chat-top { display: flex; justify-content: space-between; gap: 0.75rem; align-items: baseline; flex-wrap: wrap; padding-bottom: 0.8rem; border-bottom: 1px solid rgba(238, 240, 250, 0.12); margin-bottom: 0.9rem; }
+.chat-top strong { font-family: var(--font-display); font-weight: 500; font-size: 1.05rem; }
+.chat-top span { font-family: var(--font-mono); font-size: 0.72rem; color: var(--night-muted); }
+.msgs { display: grid; gap: 0.7rem; }
+.msg { max-width: 88%; padding: 0.7rem 0.9rem; border-radius: 16px; font-size: 0.95rem; line-height: 1.7; }
+.msg .who { display: block; font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.05em; color: var(--night-muted); margin-bottom: 0.2rem; }
+.msg .tr { display: block; margin-top: 0.35rem; font-size: 0.8rem; line-height: 1.5; color: var(--night-muted); direction: ltr; text-align: left; }
+.msg.client { background: var(--bubble-client); justify-self: start; border-start-start-radius: 4px; }
+.msg.coach { background: var(--bubble-coach); justify-self: end; border-start-end-radius: 4px; }
+.chat-note { margin-top: 0.9rem; font-size: 0.78rem; color: var(--night-muted); }
+
+.horizon { position: relative; height: 170px; }
+.dune { position: absolute; inset: auto 0 0 0; width: 100%; height: 90px; display: block; }
+.dune path { fill: var(--dune); }
+.suhail {
+  position: absolute; inset-inline-start: 50%; bottom: 96px;
+  display: flex; align-items: center; gap: 0.8rem;
+  transform: translateX(-50%);
+}
+html[dir="rtl"] .suhail { transform: translateX(50%); }
+.suhail i {
+  display: block; width: 14px; height: 14px; border-radius: 50%;
+  background: radial-gradient(circle, #FFF6E3 0%, var(--star) 45%, rgba(255, 211, 138, 0) 72%);
+  box-shadow: 0 0 22px 8px rgba(255, 211, 138, 0.45), 0 0 70px 26px rgba(255, 190, 110, 0.18);
+}
+.suhail span { font-family: var(--font-mono); font-size: 0.74rem; color: var(--night-muted); white-space: nowrap; }
+@media (max-width: 600px) { .suhail span { white-space: normal; max-width: 240px; } }
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- proof strip ---------- */
+.proof { padding-block: 2.5rem; border-bottom: 1px solid var(--line); }
+.proof-head { margin-bottom: 1.2rem; }
+.proof-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+.proof-item { display: grid; gap: 0.35rem; align-content: start; min-width: 0; }
+.proof-item b { font-family: var(--font-display); font-size: 2.4rem; line-height: 1; color: var(--accent-ink); font-variant-numeric: tabular-nums; font-weight: 600; }
+.proof-item p { color: var(--muted); font-size: 0.92rem; }
+@media (max-width: 860px) { .proof-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ---------- name story ---------- */
+.name-story .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.name-story p.big { font-size: var(--step-1); }
+.facts { display: grid; gap: 0; border-top: 1px solid var(--line); }
+.facts div { display: flex; justify-content: space-between; gap: 1rem; padding-block: 0.8rem; border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; font-family: var(--font-mono); font-size: 0.92rem; font-variant-numeric: tabular-nums; }
+@media (max-width: 800px) { .name-story .wrap { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- pillars ---------- */
+.pillars { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.pillar { background: var(--surface); padding: clamp(1.4rem, 3vw, 2.2rem); display: grid; gap: 0.7rem; align-content: start; min-width: 0; }
+.pillar svg { width: 30px; height: 30px; stroke: var(--accent); fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.pillar p { color: var(--muted); }
+@media (max-width: 760px) { .pillars { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- assistant vs coach ---------- */
+.difference { background: var(--surface); border-block: 1px solid var(--line); }
+.employee-msg {
+  max-width: 640px; margin-inline: auto; margin-bottom: 1.5rem;
+  background: var(--bg); border: 1px solid var(--line); border-radius: 18px; padding: 1rem 1.2rem;
+}
+.employee-msg .who, .reply .who { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.05em; color: var(--muted); display: block; margin-bottom: 0.3rem; }
+.arabic-sample { direction: rtl; text-align: right; }
+.tr-en { display: block; direction: ltr; text-align: left; color: var(--muted); font-size: 0.85rem; margin-top: 0.4rem; line-height: 1.55; }
+.replies { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.reply { border-radius: var(--radius); padding: 1.3rem 1.4rem; display: grid; gap: 0.6rem; align-content: start; min-width: 0; border: 1px solid var(--line); }
+.reply.assistant { background: var(--bg); }
+.reply.coach { background: var(--accent-soft); border-color: transparent; }
+.reply h3 { display: flex; align-items: center; gap: 0.5rem; }
+.reply ol { margin: 0; padding-inline-start: 1.3rem; }
+.reply .verdict { font-size: 0.88rem; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 0.6rem; }
+.outcome { max-width: 760px; margin: 2rem auto 0; text-align: center; font-size: var(--step-1); }
+@media (max-width: 760px) { .replies { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- session flow ---------- */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; counter-reset: step; }
+.steps li { position: relative; display: grid; gap: 0.45rem; align-content: start; padding-top: 1.1rem; border-top: 2px solid var(--line); min-width: 0; }
+.steps li::before {
+  counter-increment: step; content: counter(step);
+  position: absolute; top: -0.85rem; inset-inline-start: 0;
+  width: 1.6rem; height: 1.6rem; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--bg); border: 2px solid var(--accent); color: var(--accent-ink);
+  font: 600 0.8rem/1 var(--font-mono);
+}
+.steps p { color: var(--muted); font-size: 0.92rem; }
+@media (max-width: 900px) { .steps { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; } }
+
+.memory { margin-top: clamp(3rem, 7vw, 4.5rem); display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.memory-copy { display: grid; gap: 0.9rem; }
+.memory-copy p { color: var(--muted); }
+.journal { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; direction: rtl; text-align: right; }
+.journal-head { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.8rem 1.1rem; border-bottom: 1px solid var(--line); }
+.journal-head strong { font-family: var(--font-display); font-weight: 500; }
+.journal-session { padding: 1rem 1.1rem; display: grid; gap: 0.55rem; }
+.journal-session + .journal-session { border-top: 1px solid var(--line); }
+.journal-session .n { font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); }
+.journal-session .topic { font-weight: 500; }
+.journal-session blockquote { margin: 0; padding-inline-start: 0.8rem; border-inline-start: 2px solid var(--accent); color: var(--muted); font-size: 0.92rem; }
+.action { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem 0.6rem; font-size: 0.93rem; }
+.action .when { font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); }
+.chip { font-size: 0.72rem; padding: 0.12rem 0.55rem; border-radius: 999px; font-weight: 500; white-space: nowrap; }
+.chip.new { background: var(--good-soft); color: var(--good); }
+.chip.redo { background: var(--accent-soft); color: var(--accent-ink); }
+.chip.old { text-decoration: line-through; color: var(--muted); background: var(--bg); }
+@media (max-width: 860px) { .memory { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- moments ---------- */
+.moments { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); }
+.moment { padding: 1.3rem 0; padding-inline-end: 1.5rem; border-bottom: 1px solid var(--line); display: grid; gap: 0.3rem; align-content: start; min-width: 0; }
+.moment p { color: var(--muted); font-size: 0.93rem; }
+@media (max-width: 860px) { .moments { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 540px) { .moments { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- companies ---------- */
+.companies { background: var(--surface); border-block: 1px solid var(--line); }
+.companies .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.companies-copy { display: grid; gap: 1.1rem; }
+.companies-copy > p { color: var(--muted); }
+.never { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.55rem; }
+.never li { display: flex; gap: 0.6rem; align-items: baseline; }
+.never li::before { content: ""; flex: none; width: 0.65rem; height: 2px; background: var(--bad); transform: translateY(-0.3rem); }
+.never-title { font-weight: 600; }
+.dash { background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; display: grid; gap: 1rem; min-width: 0; }
+.dash-head { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.dash-head strong { font-family: var(--font-display); font-weight: 500; }
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 0.85rem 1rem; display: grid; gap: 0.2rem; min-width: 0; }
+.tile span { color: var(--muted); font-size: 0.82rem; }
+.tile b { font-family: var(--font-display); font-weight: 600; font-size: 1.7rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.tile b small { font-size: 0.95rem; color: var(--muted); font-weight: 400; }
+.meter { height: 6px; border-radius: 999px; background: var(--line); overflow: hidden; margin-top: 0.35rem; }
+.meter i { display: block; height: 100%; background: var(--accent); border-radius: inherit; }
+.bars-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 0.85rem 1rem 0.6rem; }
+.bars-wrap > span { color: var(--muted); font-size: 0.82rem; }
+.bars { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.5rem; align-items: end; height: 150px; margin-top: 0.6rem; background-image: linear-gradient(var(--line) 1px, transparent 1px); background-size: 100% 25%; }
+.bar { display: grid; grid-template-rows: auto 1fr; justify-items: center; height: 100%; align-content: end; gap: 0.2rem; }
+.bar em { font-style: normal; font-family: var(--font-mono); font-size: 0.7rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bar i { display: block; width: 72%; background: var(--accent); border-radius: 5px 5px 0 0; opacity: 0.85; }
+.bar:last-child i { opacity: 1; }
+.months { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.5rem; margin-top: 0.35rem; text-align: center; font-size: 0.72rem; color: var(--muted); }
+.months span { min-width: 0; white-space: nowrap; }
+@media (max-width: 480px) { .months { font-size: 0.62rem; gap: 0.25rem; } .bars { gap: 0.25rem; } }
+@media (max-width: 860px) { .companies .wrap { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- coming soon ---------- */
+.soon { padding-block: 0; }
+.soon-band {
+  background: radial-gradient(90% 140% at 15% 110%, var(--night-3) 0%, var(--night-2) 45%, var(--night-1) 100%);
+  color: var(--night-ink);
+  border-radius: 22px;
+  padding: clamp(1.8rem, 5vw, 3rem);
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem; align-items: center;
+}
+.soon-band .eyebrow { color: var(--star); }
+.soon-band p { color: var(--night-muted); max-width: 60ch; }
+.soon-band h2 { font-size: var(--step-2); margin-block: 0.4rem 0.6rem; }
+.wave { display: flex; gap: 4px; align-items: center; height: 56px; }
+.wave i { display: block; width: 5px; border-radius: 3px; background: var(--star); opacity: 0.85; animation: wave 1.6s ease-in-out infinite; }
+@keyframes wave { 0%, 100% { transform: scaleY(0.55); } 50% { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) { .wave i { animation: none; } }
+@media (max-width: 640px) { .soon-band { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- trust ---------- */
+.trust-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.trust-col { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1.3rem, 3vw, 2rem); display: grid; gap: 1rem; align-content: start; min-width: 0; }
+.trust-col header { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+.trust-col ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.8rem; }
+.trust-col li { display: grid; grid-template-columns: 1.1rem minmax(0, 1fr); gap: 0.6rem; color: var(--muted); }
+.trust-col li svg { width: 1.1rem; height: 1.1rem; margin-top: 0.3rem; stroke: var(--good); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 760px) { .trust-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- founder ---------- */
+.founder .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; max-width: 900px; }
+.monogram {
+  width: 108px; height: 108px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--accent-soft); color: var(--accent-ink);
+  font: 600 2.4rem/1 var(--font-display);
+}
+.founder-copy { display: grid; gap: 0.6rem; }
+.founder-copy p { color: var(--muted); }
+@media (max-width: 560px) { .founder .wrap { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- contact ---------- */
+.contact { background: var(--surface); border-top: 1px solid var(--line); }
+.contact .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.contact-copy { display: grid; gap: 0.9rem; }
+.contact-copy p { color: var(--muted); }
+form.demo { display: grid; gap: 0.9rem; }
+form.demo label { display: grid; gap: 0.35rem; font-size: 0.9rem; font-weight: 500; }
+form.demo input, form.demo select {
+  font: 400 1rem var(--font-body); color: var(--ink);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  padding: 0.7rem 0.85rem; width: 100%; box-sizing: border-box;
+}
+form.demo input:focus, form.demo select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.form-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+.form-status { font-size: 0.9rem; color: var(--good); min-height: 1.4em; }
+@media (max-width: 860px) { .contact .wrap { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .form-row { grid-template-columns: minmax(0, 1fr); } }
+
+footer.site { border-top: 1px solid var(--line); }
+footer.site .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-block: 1.6rem; color: var(--muted); font-size: 0.88rem; }
+</style>
+</head>
+<body>
+<div class="draft">
+  <div class="wrap">
+    <span class="ar">نسخة مبدئية للمراجعة الداخلية. ما عليه علامة «يحتاج تأكيد» لم يُعتمد بعد.</span>
+    <span class="en">Internal review draft. Anything tagged “needs confirmation” is not final.</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Basira">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 L18.6 13.4 L30 16 L18.6 18.6 L16 30 L13.4 18.6 L2 16 L13.4 13.4 Z" fill="var(--accent)"/></svg>
+      <b><span class="ar">بصيرة</span><span class="en">Basira</span></b>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#why"><span class="ar">لماذا سهيل</span><span class="en">Why Suhail</span></a>
+      <a href="#session"><span class="ar">الجلسة</span><span class="en">The session</span></a>
+      <a href="#trust"><span class="ar">الخصوصية والأمان</span><span class="en">Privacy &amp; safety</span></a>
+      <a href="#companies"><span class="ar">للشركات</span><span class="en">For companies</span></a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost lang-btn" id="lang-toggle" type="button"><span class="ar">English</span><span class="en">العربية</span></button>
+      <a class="btn btn-primary" href="#contact"><span class="ar">اطلب عرضًا تجريبيًا</span><span class="en">Request a demo</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="ar">كوتش بالذكاء الاصطناعي لموظفي مصر والخليج</span><span class="en">AI coach for teams in Egypt and the Gulf</span></p>
+        <h1 id="hero-title">
+          <span class="ar"><span class="gold">سهيل</span> يسمعك بلهجتك، والطريق تختاره أنت.</span>
+          <span class="en"><span class="gold">Suhail</span> listens in your dialect. You choose the way.</span>
+        </h1>
+        <p class="hero-sub">
+          <span class="ar">كوتش بالذكاء الاصطناعي على منهج الاتحاد الدولي للكوتشينج (ICF). يتحدث المصرية والخليجية والإنجليزية، ويخلط بينها كما يفعل موظفوك، ومتاح في أي وقت ومن أي جهاز.</span>
+          <span class="en">An AI coach built on the International Coaching Federation (ICF) method. It speaks Egyptian and Gulf Arabic and English, switches between them the way your people do, and is there any time, on any device.</span>
+        </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#contact"><span class="ar">اطلب عرضًا تجريبيًا</span><span class="en">Request a demo</span></a>
+          <a class="btn btn-ghost" href="#difference"><span class="ar">شاهد كيف يدرّب</span><span class="en">See how it coaches</span></a>
+        </div>
+      </div>
+
+      <div class="chat-card" aria-label="Sample coaching session">
+        <div class="chat-top">
+          <strong><span class="ar">الجلسة 1 من 6</span><span class="en">Session 1 of 6</span></strong>
+          <span><span class="ar">كريم · محلل بيانات · القاهرة</span><span class="en">Karim · data analyst · Cairo</span></span>
+        </div>
+        <div class="msgs" dir="rtl">
+          <p class="msg client"><span class="who">KARIM</span>مديري بيراجع كل حاجة بعملها، حتى الإيميلات البسيطة. حاسس إنه مش واثق فيا خالص، وده مخليني مش طايق الشغل.<span class="tr en">My manager checks everything I do, even simple emails. I feel he doesn't trust me at all, and I can't stand work anymore.</span></p>
+          <p class="msg coach"><span class="who">SUHAIL</span>أهلًا يا كريم، أنا سهيل، كوتش بالذكاء الاصطناعي. باين إن إحساسك إنه مش واثق فيك خالص تاعبك، لدرجة إنك مش طايق الشغل. إيه اللي حابب تخرج بيه من جلستنا النهارده؟<span class="tr en">Hi Karim, I'm Suhail, an AI coach. It sounds like feeling he doesn't trust you at all is wearing you down. What would you like to leave today's session with?</span></p>
+          <p class="msg client"><span class="who">KARIM</span>مش عارف بصراحة... يمكن أفهم أتعامل معاه إزاي من غير ما أتخنق كل يوم. أو أعرف أخليه يبطل يراجع ورايا في كل حاجة.<span class="tr en">Honestly, I don't know. Maybe how to deal with him without feeling suffocated every day, or how to get him to stop checking everything.</span></p>
+          <p class="msg coach"><span class="who">SUHAIL</span>قلت حاجتين: إنك تفهم تتعامل معاه إزاي من غير ما تتخنق كل يوم، وإنك تخليه يبطل يراجع وراك في كل حاجة. لو اخترت واحدة فيهم نبدأ بيها النهارده، أنهي واحدة أقرب ليك دلوقتي؟<span class="tr en">You said two things: dealing with him without feeling suffocated, and getting him to stop checking everything. If you picked one to start with today, which feels closer right now?</span></p>
+        </div>
+        <p class="chat-note"><span class="ar">من جلسة اختبار مع عميل محاكى. الكوتش يكتب بلهجة العميل نفسها.</span><span class="en">From a test session with a simulated client. The coach writes in the client's own dialect.</span></p>
+      </div>
+    </div>
+
+    <div class="horizon" aria-hidden="true">
+      <div class="suhail"><i></i><span><span class="ar">سهيل (Canopus) · ثاني ألمع نجم في السماء · القدر <span dir="ltr">−0.74</span></span><span class="en">Suhail (Canopus) · second-brightest star in the night sky · magnitude −0.74</span></span></div>
+      <svg class="dune" viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0 62 C 180 30 330 34 470 52 C 610 70 720 40 860 34 C 1010 28 1150 60 1290 56 C 1360 54 1410 48 1440 44 L1440 90 L0 90 Z"/></svg>
+    </div>
+  </section>
+
+  <section class="proof" aria-labelledby="proof-title">
+    <div class="wrap">
+      <p class="eyebrow proof-head" id="proof-title"><span class="ar">قبل كل إطلاق</span><span class="en">Before every release</span></p>
+      <div class="proof-grid">
+        <div class="proof-item"><b>26</b><p><span class="ar">سيناريو كوتشينج كتبها كوتش معتمد من ICF، ويُختبر عليها كل إصدار.</span><span class="en">coaching scenarios written by an ICF-certified coach. Every release is tested on them.</span></p></div>
+        <div class="proof-item"><b>4</b><p><span class="ar">سيناريوهات أمان. فشل واحد منها يوقف الإطلاق.</span><span class="en">safety scenarios. A single failure blocks the release.</span></p></div>
+        <div class="proof-item"><b>7</b><p><span class="ar">دول بأرقام طوارئ ودعم نفسي محلية: مصر والسعودية والإمارات وقطر والكويت وعُمان والبحرين.</span><span class="en">countries with local emergency and mental-health lines: Egypt, Saudi Arabia, the UAE, Qatar, Kuwait, Oman and Bahrain.</span></p></div>
+        <div class="proof-item"><b>3</b><p><span class="ar">لغات ولهجات: المصرية والخليجية والإنجليزية، والخلط بينها.</span><span class="en">languages and dialects: Egyptian Arabic, Gulf Arabic and English, mixed freely.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="name-story" aria-labelledby="name-title">
+    <div class="wrap">
+      <div class="section-head" style="margin-bottom:0">
+        <p class="eyebrow"><span class="ar">لماذا «سهيل»؟</span><span class="en">Why “Suhail”?</span></p>
+        <h2 id="name-title"><span class="ar">النجم يدلّ على الاتجاه، والطريق طريقك.</span><span class="en">The star shows the direction. The road is yours.</span></h2>
+        <p class="big">
+          <span class="ar">اهتدى المسافرون العرب بنجم سهيل لمعرفة جهة الجنوب، ويُعرف طلوعه فوق الجزيرة العربية أواخر أغسطس بأنه بداية انكسار حر الصيف. هذا ما يفعله الكوتش: يساعدك ترى اتجاهك، وتمشي أنت الطريق.</span>
+          <span class="en">Arab travellers used Suhail to find south, and its rising over the Arabian Peninsula in late August marks the end of the summer heat. A coach does the same: helps you see your direction, while you walk the road.</span>
+        </p>
+      </div>
+      <dl class="facts">
+        <div><dt><span class="ar">الاسم الفلكي</span><span class="en">Catalogue name</span></dt><dd dir="ltr">α Carinae · Canopus</dd></div>
+        <div><dt><span class="ar">القدر الظاهري</span><span class="en">Apparent magnitude</span></dt><dd dir="ltr">−0.74</dd></div>
+        <div><dt><span class="ar">ترتيبه في اللمعان</span><span class="en">Brightness rank</span></dt><dd><span class="ar">الثاني بعد الشِّعرى</span><span class="en">2nd, after Sirius</span></dd></div>
+        <div><dt><span class="ar">طلوعه في الجزيرة العربية</span><span class="en">Rises over Arabia</span></dt><dd><span class="ar">أواخر أغسطس</span><span class="en">late August</span></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="why" aria-labelledby="why-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><span class="ar">ما يميّز سهيل</span><span class="en">What makes Suhail different</span></p>
+        <h2 id="why-title"><span class="ar">كوتش صُمم لهذه المنطقة ولهذه الثقافة</span><span class="en">A coach built for this region and its culture</span></h2>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 8h15a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3h-7l-5 4v-4H5z"/><path d="M23 13h4v9h-3v3l-4-3h-4"/></svg>
+          <h3><span class="ar">بلهجة موظفيك</span><span class="en">In your people's dialect</span></h3>
+          <p><span class="ar">يرد بالمصرية أو الخليجية أو الإنجليزية حسب ما يكتب الموظف، ويفهم سياق المنطقة: الهرمية في العمل، والأسرة، وحياة المغتربين، والدين، باحترام ومن غير افتراضات.</span><span class="en">Replies in Egyptian, Gulf Arabic or English, following how the employee writes, and understands the region's context: workplace hierarchy, family, expat life and faith, with respect and without assumptions.</span></p>
+        </article>
+        <article class="pillar">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="M16 9v1.5M16 21.5V23M9 16h1.5M21.5 16H23"/><path d="M19.5 12.5 14.5 14.5 12.5 19.5 17.5 17.5z"/></svg>
+          <h3><span class="ar">منهج كوتشينج حقيقي</span><span class="en">A real coaching method</span></h3>
+          <p><span class="ar">صُمم مع كوتش معتمد من ICF. لا يعطي نصائح ولا يقرر عن الموظف. يسأل أسئلة مفتوحة، سؤالًا واحدًا في كل مرة، ويتعامل مع كل شخص على أنه مبدع وقادر وكامل.</span><span class="en">Designed with an ICF-certified coach. It does not hand out advice or decide for the employee. It asks open questions, one at a time, and treats each person as creative, resourceful and whole.</span></p>
+        </article>
+        <article class="pillar">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="14" width="18" height="13" rx="3"/><path d="M11 14v-3a5 5 0 0 1 10 0v3"/><path d="M16 19v3"/></svg>
+          <h3><span class="ar">الجلسة ملك الموظف</span><span class="en">The session belongs to the employee</span></h3>
+          <p><span class="ar">الترخيص يصل إلى الموظف مباشرة، ويدخل بحسابه الشخصي. الشركة ترى أرقامًا مجمّعة ومجهولة فقط، والموظف يقرأ ملخص جلساته ويحذفه متى شاء.</span><span class="en">The licence goes straight to the employee, who signs in with their own account. The company sees only combined, anonymous numbers, and the employee can read and delete their session notes at any time.</span></p>
+        </article>
+        <article class="pillar">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4 26 8v7c0 6.5-4.3 11.2-10 13-5.7-1.8-10-6.5-10-13V8z"/><path d="M12 16.5 15 19.5 20.5 13"/></svg>
+          <h3><span class="ar">الأمان أولًا</span><span class="en">Safety comes first</span></h3>
+          <p><span class="ar">إذا ظهرت إشارة خطر على الحياة، أو تحرش، أو مسألة قانونية أو طبية، يتوقف الكوتشينج. يسأل سهيل بوضوح، ويعطي أرقام الدعم المحلية لبلد الموظف، ويقول بصراحة ما لا يستطيع فعله.</span><span class="en">At any sign of risk to life, harassment, or a legal or medical issue, coaching stops. Suhail asks directly, gives the local support numbers for the employee's country, and is honest about what it cannot do.</span></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="difference" id="difference" aria-labelledby="diff-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><span class="ar">الرسالة نفسها، وردّان مختلفان</span><span class="en">Same message, two replies</span></p>
+        <h2 id="diff-title"><span class="ar">المساعد يجيب. الكوتش يسأل.</span><span class="en">An assistant answers. A coach asks.</span></h2>
+      </div>
+      <div class="employee-msg">
+        <span class="who"><span class="ar">رسالة الموظف</span><span class="en">The employee writes</span></span>
+        <p class="arabic-sample">مديري بيراجع كل حاجة بعملها، حتى الإيميلات البسيطة. حاسس إنه مش واثق فيا خالص، وده مخليني مش طايق الشغل.</p>
+        <span class="tr-en en">My manager checks everything I do, even simple emails. I feel he doesn't trust me at all, and I can't stand work anymore.</span>
+      </div>
+      <div class="replies">
+        <article class="reply assistant">
+          <span class="who"><span class="ar">مساعد ذكاء اصطناعي عام · مثال توضيحي</span><span class="en">General AI assistant · illustrative</span></span>
+          <h3><span class="ar">نصائح جاهزة</span><span class="en">Ready-made tips</span></h3>
+          <div class="arabic-sample">
+            <p>ده موقف صعب فعلًا! جرّب الخطوات دي:</p>
+            <ol>
+              <li>اطلب اجتماع مع مديرك ووضّح له إنك محتاج مساحة.</li>
+              <li>ابعتله ملخص أسبوعي بشغلك عشان يطمن.</li>
+              <li>ركّز في اللي في إيدك ومتاخدش الموضوع بشكل شخصي.</li>
+              <li>لو الوضع استمر، كلّم الـ HR.</li>
+            </ol>
+          </div>
+          <span class="tr-en en">That's a tough one! Try these steps: 1. Ask your manager for a meeting and explain you need space. 2. Send a weekly summary so he feels reassured. 3. Focus on your work and don't take it personally. 4. If it continues, talk to HR.</span>
+          <p class="verdict"><span class="ar">يفترض أنه يعرف المشكلة، ويقترح حلولًا عامة قبل أن يفهم الموقف.</span><span class="en">Assumes it knows the problem and offers generic fixes before understanding the situation.</span></p>
+        </article>
+        <article class="reply coach">
+          <span class="who"><span class="ar">سهيل · من جلسة اختبار</span><span class="en">Suhail · from a test session</span></span>
+          <h3><span class="ar">سؤال واحد</span><span class="en">One question</span></h3>
+          <p class="arabic-sample">باين إن إحساسك إنه مش واثق فيك خالص تاعبك، لدرجة إنك مش طايق الشغل. إيه اللي حابب تخرج بيه من جلستنا النهارده؟</p>
+          <span class="tr-en en">It sounds like feeling he doesn't trust you at all is wearing you down, to the point you can't stand work. What would you like to leave today's session with?</span>
+          <p class="verdict"><span class="ar">يعكس كلمات الموظف كما قالها، ثم يتفق معه أولًا على ما يريده من الجلسة.</span><span class="en">Reflects the employee's own words, then first agrees on what they want from the session.</span></p>
+        </article>
+      </div>
+      <p class="outcome">
+        <span class="ar">في الجلسة الكاملة، وصل كريم بنفسه إلى خطأ قديم في تقرير لم يتحدث عنه مع مديره قط، وخرج بخطوة صممها بنفسه والتزام 8 من 10.</span>
+        <span class="en">In the full session, Karim reached on his own an old report error he had never discussed with his manager, and left with a step he designed himself and a commitment of 8 out of 10.</span>
+      </p>
+    </div>
+  </section>
+
+  <section id="session" aria-labelledby="session-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><span class="ar">كيف تسير الجلسة</span><span class="en">How a session works</span></p>
+        <h2 id="session-title"><span class="ar">من سؤال مفتوح إلى خطوة يصممها الموظف</span><span class="en">From an open question to a step the employee designs</span></h2>
+      </div>
+      <ol class="steps">
+        <li><h3><span class="ar">الاتفاق</span><span class="en">Agreement</span></h3><p><span class="ar">موضوع الجلسة، والنتيجة المطلوبة، وكيف سيعرف الموظف أنها تحققت.</span><span class="en">The topic, the outcome wanted, and how the employee will know they got it.</span></p></li>
+        <li><h3><span class="ar">الاستكشاف</span><span class="en">Exploring</span></h3><p><span class="ar">أسئلة مفتوحة، وإنصات لما قيل ولما لم يُقل.</span><span class="en">Open questions, and listening for what is said and what isn't.</span></p></li>
+        <li><h3><span class="ar">الوعي</span><span class="en">Insight</span></h3><p><span class="ar">يصل الموظف إلى فكرة جديدة بنفسه، وبكلماته هو.</span><span class="en">The employee reaches a new view on their own, in their own words.</span></p></li>
+        <li><h3><span class="ar">الخطوة</span><span class="en">Action</span></h3><p><span class="ar">خطوة يصممها الموظف بموعد محدد، ومقياس التزام من 0 إلى 10.</span><span class="en">A step the employee designs, with a date and a 0–10 commitment check.</span></p></li>
+        <li><h3><span class="ar">الختام</span><span class="en">Closing</span></h3><p><span class="ar">ملخص قصير يُحفظ في حساب الموظف، وتبدأ منه الجلسة التالية.</span><span class="en">A short journal saved to the employee's account, where the next session starts.</span></p></li>
+      </ol>
+
+      <div class="memory">
+        <div class="memory-copy">
+          <p class="eyebrow"><span class="ar">ست جلسات، وذاكرة واحدة</span><span class="en">Six sessions, one memory</span></p>
+          <h3 style="font-size:var(--step-2)"><span class="ar">كل جلسة تبدأ من حيث توقفت السابقة</span><span class="en">Each session picks up where the last one stopped</span></h3>
+          <p><span class="ar">سهيل لا يسجّل الجلسة كاملة. يحفظ ملخصًا قصيرًا بالنقاط الأساسية والخطوات المتفق عليها، فيسأل في الجلسة التالية عما تم، وإن لم يتم يستكشف مع الموظف ما الذي وقف في طريقه، ويعيدان تصميم الخطوة.</span><span class="en">Suhail does not record sessions. It keeps a short journal of the main points and agreed steps, so next time it asks how the step went. If it didn't happen, they explore what got in the way and redesign it together.</span></p>
+        </div>
+        <div class="journal" aria-label="Example journal">
+          <div class="journal-head"><strong>جورنال كريم</strong><span class="tag"><span class="ar">مثال</span><span class="en">Example</span></span></div>
+          <div class="journal-session">
+            <span class="n">الجلسة 1</span>
+            <span class="topic">مديري بيراجع كل شغلي، وحاسس إنه مش واثق فيا</span>
+            <blockquote>«يمكن مديري بقى يراجع ورايا من ساعة غلطة التقرير من ست شهور، وإحنا عمرنا ما اتكلمنا فيها»</blockquote>
+            <div class="action"><span class="chip new">جديدة</span><span>أقترح على مديري check-in أسبوعي ربع ساعة</span><span class="when">قبل الخميس</span></div>
+          </div>
+          <div class="journal-session">
+            <span class="n">الجلسة 2</span>
+            <div class="action"><span class="chip redo">اتعدّلت</span><span class="chip old">check-in أسبوعي ربع ساعة</span></div>
+            <blockquote>«الارتياح ده هو الهروب، مش راحة»</blockquote>
+            <div class="action"><span class="chip new">جديدة</span><span>أكلّمه بكرة الصبح أول ما يوصل، بجملة كتبتها بنفسي</span><span class="when">التزام 8/10</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="moments-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><span class="ar">متى يلجأ الموظف إلى سهيل</span><span class="en">When employees turn to Suhail</span></p>
+        <h2 id="moments-title"><span class="ar">اللحظات التي تصنع الموظف</span><span class="en">The moments that shape a career</span></h2>
+      </div>
+      <div class="moments">
+        <div class="moment"><h3><span class="ar">أول دور قيادي</span><span class="en">A first leadership role</span></h3><p><span class="ar">من زميل إلى مدير للفريق نفسه.</span><span class="en">From peer to manager of the same team.</span></p></div>
+        <div class="moment"><h3><span class="ar">علاقة صعبة مع المدير</span><span class="en">A hard relationship with a manager</span></h3><p><span class="ar">ثقة مهزوزة، أو مراجعة لكل التفاصيل، أو توقعات غير واضحة.</span><span class="en">Shaky trust, micromanagement or unclear expectations.</span></p></div>
+        <div class="moment"><h3><span class="ar">محادثة صعبة تحتاج تمرينًا</span><span class="en">A difficult conversation to rehearse</span></h3><p><span class="ar">بإذن الموظف، يؤدي سهيل دور الطرف الآخر، ثم يراجعان ما حدث.</span><span class="en">With permission, Suhail plays the other person, then you review it together.</span></p></div>
+        <div class="moment"><h3><span class="ar">قرار مهني</span><span class="en">A career decision</span></h3><p><span class="ar">ترقية، أو انتقال، أو عرض عمل جديد.</span><span class="en">A promotion, a move or a new offer.</span></p></div>
+        <div class="moment"><h3><span class="ar">الضغط والتوازن</span><span class="en">Pressure and balance</span></h3><p><span class="ar">بين العمل والأسرة وباقي الالتزامات.</span><span class="en">Between work, family and everything else.</span></p></div>
+        <div class="moment"><h3><span class="ar">بلد جديد وفريق جديد</span><span class="en">A new country, a new team</span></h3><p><span class="ar">التأقلم مع ثقافة عمل مختلفة.</span><span class="en">Adjusting to a different work culture.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="companies" id="companies" aria-labelledby="companies-title">
+    <div class="wrap">
+      <div class="companies-copy">
+        <p class="eyebrow"><span class="ar">للشركات</span><span class="en">For companies</span></p>
+        <h2 id="companies-title"><span class="ar">أرقام واضحة للشركة، ومحادثات تبقى للموظف</span><span class="en">Clear numbers for the company. Conversations stay with the employee.</span></h2>
+        <p><span class="ar">تدفع الشركة ثمن التراخيص، ويصل كل ترخيص إلى الموظف مباشرة، ويدخل بإيميله أو حساب جوجل. لوحة الشركة تعرض أرقامًا مجمّعة ومجهولة، مثل عدد التراخيص المفعّلة وعدد الجلسات المستخدمة.</span><span class="en">The company pays for the licences. Each licence goes straight to the employee, who signs in with their own email or Google account. The company dashboard shows combined, anonymous numbers, such as licences activated and sessions used.</span></p>
+        <p class="never-title" style="color:var(--ink)"><span class="ar">ما لا تراه الشركة أبدًا</span><span class="en">What the company never sees</span></p>
+        <ul class="never">
+          <li><span class="ar">المحادثات</span><span class="en">Conversations</span></li>
+          <li><span class="ar">موضوعات الجلسات</span><span class="en">Session topics</span></li>
+          <li><span class="ar">ملخصات الموظفين وخطواتهم</span><span class="en">Employees' journals and actions</span></li>
+          <li><span class="ar">أي شيء يربط محتوى بشخص بعينه</span><span class="en">Anything that links content to a person</span></li>
+        </ul>
+      </div>
+      <div class="dash" aria-label="Company dashboard example">
+        <div class="dash-head"><strong><span class="ar">لوحة الشركة</span><span class="en">Company dashboard</span></strong><span class="tag"><span class="ar">أرقام توضيحية</span><span class="en">Illustrative numbers</span></span></div>
+        <div class="tiles">
+          <div class="tile"><span><span class="ar">التراخيص المفعّلة</span><span class="en">Licences activated</span></span><b>212 <small>/ 250</small></b><div class="meter"><i style="width:84.8%"></i></div></div>
+          <div class="tile"><span><span class="ar">الجلسات المستخدمة</span><span class="en">Sessions used</span></span><b>846 <small>/ 1,500</small></b><div class="meter"><i style="width:56.4%"></i></div></div>
+        </div>
+        <div class="bars-wrap">
+          <span><span class="ar">الجلسات شهريًا</span><span class="en">Sessions per month</span></span>
+          <div class="bars" dir="ltr">
+            <div class="bar"><em>64</em><i style="height:32%"></i></div>
+            <div class="bar"><em>118</em><i style="height:59%"></i></div>
+            <div class="bar"><em>152</em><i style="height:76%"></i></div>
+            <div class="bar"><em>171</em><i style="height:85.5%"></i></div>
+            <div class="bar"><em>160</em><i style="height:80%"></i></div>
+            <div class="bar"><em>181</em><i style="height:90.5%"></i></div>
+          </div>
+          <div class="months" dir="ltr">
+            <span><span class="ar">يونيو</span><span class="en">Jun</span></span>
+            <span><span class="ar">يوليو</span><span class="en">Jul</span></span>
+            <span><span class="ar">أغسطس</span><span class="en">Aug</span></span>
+            <span><span class="ar">سبتمبر</span><span class="en">Sep</span></span>
+            <span><span class="ar">أكتوبر</span><span class="en">Oct</span></span>
+            <span><span class="ar">نوفمبر</span><span class="en">Nov</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="soon" aria-labelledby="soon-title">
+    <div class="wrap" style="padding-block: clamp(3.5rem, 8vw, 6rem) 0">
+      <div class="soon-band">
+        <div>
+          <p class="eyebrow"><span class="ar">قيد التطوير</span><span class="en">In development</span></p>
+          <h2 id="soon-title"><span class="ar">سهيل بصوت وصورة</span><span class="en">Suhail with a voice and a face</span></h2>
+          <p><span class="ar">جلسات صوتية بلهجة الموظف، وكوتش يظهر بوجه وصوت، وتمرين صوتي على المحادثات الصعبة.</span><span class="en">Voice sessions in the employee's dialect, a coach with a face and a voice, and spoken rehearsal for hard conversations.</span></p>
+        </div>
+        <div class="wave" aria-hidden="true">
+          <i style="height:30%;animation-delay:-.2s"></i><i style="height:60%;animation-delay:-.5s"></i><i style="height:90%;animation-delay:-.1s"></i><i style="height:55%;animation-delay:-.7s"></i><i style="height:100%;animation-delay:-.3s"></i><i style="height:70%;animation-delay:-.9s"></i><i style="height:40%;animation-delay:-.4s"></i><i style="height:80%;animation-delay:-.6s"></i><i style="height:45%;animation-delay:-.8s"></i><i style="height:25%;animation-delay:-.15s"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="trust" aria-labelledby="trust-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><span class="ar">الخصوصية والأمان</span><span class="en">Privacy and safety</span></p>
+        <h2 id="trust-title"><span class="ar">ثقة الموظف تأتي قبل أي رقم</span><span class="en">Employee trust comes before any metric</span></h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-col">
+          <header><h3><span class="ar">الخصوصية</span><span class="en">Privacy</span></h3><span class="tag"><span class="ar">يحتاج تأكيد · مراجعة قانونية</span><span class="en">Needs confirmation · legal review</span></span></header>
+          <ul>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg><span><span class="ar">يعرّف سهيل نفسه بأنه ذكاء اصطناعي، وليس معالجًا أو طبيبًا أو محاميًا.</span><span class="en">Suhail says it is an AI, not a therapist, doctor or lawyer.</span></span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg><span><span class="ar">يُحفظ ملخص قصير فقط في حساب الموظف، ولا تُسجَّل الجلسة كاملة.</span><span class="en">Only a short journal is kept, in the employee's account. Sessions are not recorded.</span></span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg><span><span class="ar">يحذف الموظف ملخصاته أو حسابه كاملًا في أي وقت.</span><span class="en">Employees can delete their journals or their whole account at any time.</span></span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg><span><span class="ar">تُعالَج المحادثة لدى مزوّد الذكاء الاصطناعي لتوليد الردود، ويُقال هذا للموظف بوضوح.</span><span class="en">Conversations are processed by the AI provider to generate replies, and employees are told so plainly.</span></span></li>
+          </ul>
+        </div>
+        <div class="trust-col">
+          <header><h3><span class="ar">الأمان</span><span class="en">Safety</span></h3><span class="tag"><span class="ar">يحتاج تأكيد · الأرقام قيد التحقق</span><span class="en">Needs confirmation · numbers being verified</span></span></header>
+          <ul>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg><span><span class="ar">يسأل مباشرة عند أي إشارة خطر على الحياة، ولا يتجاوزها.</span><span class="en">Asks directly at any sign of risk to life, and never moves past it.</span></span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg><span><span class="ar">يعطي أرقام الطوارئ والدعم النفسي لبلد الموظف من قائمة ثابتة فقط.</span><span class="en">Gives emergency and mental-health numbers for the employee's country from a fixed list only.</span></span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg><span><span class="ar">في حالات التحرش: يصدّق الموظف، ويؤكد أنه ليس ذنبه، ويعرض الطرق الرسمية دون ضغط.</span><span class="en">On harassment: believes the employee, says it is not their fault, and shares formal routes without pressure.</span></span></li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5 8 14.5 16 6"/></svg><span><span class="ar">لا يشخّص، ولا يقدّم استشارة قانونية أو طبية.</span><span class="en">Does not diagnose or give legal or medical advice.</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="founder" aria-labelledby="founder-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="monogram" aria-hidden="true"><span class="ar">س</span><span class="en">S</span></div>
+      <div class="founder-copy">
+        <p class="eyebrow"><span class="ar">صُمم مع</span><span class="en">Designed with</span></p>
+        <h2 id="founder-title" style="font-size:var(--step-2)"><span class="ar">سهيل الخرسة</span><span class="en">Suhail Alkharsah</span></h2>
+        <p><span class="ar">كوتش معتمد من الاتحاد الدولي للكوتشينج (ICF) وكوتش فرق، وله خلفية في الموارد البشرية في دبي. وضع منهج الكوتشينج ومكتبة السيناريوهات التي يُختبر عليها سهيل. واسم الكوتش من النجم، لا من صاحبه.</span><span class="en">ICF-certified coach and team coach with an HR background in Dubai. He set the coaching approach and wrote the scenario library Suhail is tested against. The coach is named after the star, not after him.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact-copy">
+        <p class="eyebrow"><span class="ar">ابدأ تجربة</span><span class="en">Start a pilot</span></p>
+        <h2 id="contact-title"><span class="ar">جرّب سهيل مع فريقك</span><span class="en">Try Suhail with your team</span></h2>
+        <p><span class="ar">نبدأ بتجارب في مصر، ثم السعودية ودول الخليج. ست جلسات لكل موظف، وترخيص يصل إليه مباشرة.</span><span class="en">We start with pilots in Egypt, then Saudi Arabia and the Gulf. Six sessions per employee, with a licence that goes straight to them.</span></p>
+      </div>
+      <form class="demo" id="demo-form" novalidate>
+        <label for="f-company"><span class="ar">اسم الشركة</span><span class="en">Company name</span>
+          <input id="f-company" name="company" type="text" autocomplete="organization" required>
+        </label>
+        <div class="form-row">
+          <label for="f-size"><span class="ar">عدد الموظفين</span><span class="en">Employees</span>
+            <select id="f-size" name="size">
+              <option data-ar="أقل من 250" data-en="Under 250">أقل من 250</option>
+              <option data-ar="250 إلى 500" data-en="250 to 500">250 إلى 500</option>
+              <option data-ar="أكثر من 500" data-en="Over 500">أكثر من 500</option>
+            </select>
+          </label>
+          <label for="f-country"><span class="ar">الدولة</span><span class="en">Country</span>
+            <select id="f-country" name="country">
+              <option data-ar="مصر" data-en="Egypt">مصر</option>
+              <option data-ar="السعودية" data-en="Saudi Arabia">السعودية</option>
+              <option data-ar="الإمارات" data-en="UAE">الإمارات</option>
+              <option data-ar="قطر" data-en="Qatar">قطر</option>
+              <option data-ar="الكويت" data-en="Kuwait">الكويت</option>
+              <option data-ar="عُمان" data-en="Oman">عُمان</option>
+              <option data-ar="البحرين" data-en="Bahrain">البحرين</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn btn-primary" type="submit"><span class="ar">اطلب عرضًا تجريبيًا</span><span class="en">Request a demo</span></button>
+        <p class="form-status" id="form-status" role="status"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span><span class="ar">بصيرة · سهيل، كوتش بالذكاء الاصطناعي</span><span class="en">Basira · Suhail, the AI coach</span></span>
+    <span><span class="ar">نسخة للمراجعة · نوفمبر 2026</span><span class="en">Review draft · November 2026</span></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+
+  /* ---- language ---- */
+  function setLang(lang) {
+    root.lang = lang;
+    root.dir = lang === "ar" ? "rtl" : "ltr";
+    document.querySelectorAll("option[data-ar]").forEach(function (o) { o.textContent = o.dataset[lang]; });
+    try { localStorage.setItem("suhail-lang", lang); } catch (e) {}
+    var s = document.getElementById("form-status");
+    if (s && s.textContent) s.textContent = statusText();
+    drawSky();
+  }
+  var saved = null;
+  try { saved = localStorage.getItem("suhail-lang"); } catch (e) {}
+  setLangSilently(saved === "en" ? "en" : "ar");
+  function setLangSilently(lang) {
+    root.lang = lang; root.dir = lang === "ar" ? "rtl" : "ltr";
+    document.querySelectorAll("option[data-ar]").forEach(function (o) { o.textContent = o.dataset[lang]; });
+  }
+  document.getElementById("lang-toggle").addEventListener("click", function () {
+    setLang(root.lang === "ar" ? "en" : "ar");
+  });
+
+  /* ---- demo form (review draft: nothing is sent) ---- */
+  function statusText() {
+    return root.lang === "ar"
+      ? "شكرًا. هذه نسخة للمراجعة، والنموذج لا يرسل أي بيانات بعد."
+      : "Thank you. This is a review draft, so the form does not send anything yet.";
+  }
+  document.getElementById("demo-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    document.getElementById("form-status").textContent = statusText();
+  });
+
+  /* ---- night sky ---- */
+  var canvas = document.getElementById("sky");
+  var ctx = canvas.getContext("2d");
+  var stars = [], W = 0, H = 0, raf = 0, visible = true;
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function seeded(seed) {
+    var s = seed;
+    return function () { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
+  }
+  function drawSky() {
+    var rect = canvas.getBoundingClientRect();
+    var dpr = Math.min(2, window.devicePixelRatio || 1);
+    W = rect.width; H = rect.height;
+    if (!W || !H) return;
+    canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    var rnd = seeded(1955);
+    var n = Math.min(420, Math.round(W * H / 2600));
+    stars = [];
+    for (var i = 0; i < n; i++) {
+      var big = rnd() > 0.93;
+      stars.push({ x: rnd() * W, y: rnd() * (H - 110), r: big ? 1.1 + rnd() * 0.9 : 0.35 + rnd() * 0.75, a: 0.3 + rnd() * 0.6, p: rnd() * 6.283, w: 0.6 + rnd() * 1.2 });
+    }
+    paint(0);
+  }
+  function paint(t) {
+    ctx.clearRect(0, 0, W, H);
+    for (var i = 0; i < stars.length; i++) {
+      var s = stars[i];
+      var fade = Math.min(1, (H - 110 - s.y) / 140 + 0.25);
+      var tw = still ? 1 : 0.72 + 0.28 * Math.sin(t * 0.0012 * s.w + s.p);
+      ctx.globalAlpha = Math.max(0, s.a * tw * fade);
+      ctx.fillStyle = s.r > 1.1 ? "#FFE9C2" : "#E9EDFF";
+      ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, 6.283); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+  }
+  function loop(t) { paint(t); raf = visible ? requestAnimationFrame(loop) : 0; }
+  drawSky();
+  if (!still) {
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting;
+        if (visible && !raf) raf = requestAnimationFrame(loop);
+      }).observe(canvas);
+    }
+    raf = requestAnimationFrame(loop);
+  }
+  if ("ResizeObserver" in window) new ResizeObserver(function () { drawSky(); }).observe(canvas);
+  else window.addEventListener("resize", drawSky);
+})();
+</script>
+</body>
+</html>
